@@ -1,0 +1,6 @@
+{
+  "name": "LocalLift AI",
+  "description": "Smart Business Analytics Advisor for automated dataset profiling, data quality auditing, Gemini-powered ML algorithm recommendations, statistical techniques, and executive business insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
